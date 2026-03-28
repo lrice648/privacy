@@ -1,0 +1,3 @@
+# Privacy and How To Protect Yourself In The Modern Age 
+
+The goal of this repository is to be a living resource on protecting your privacy in a time where your information is being used against you - politically, economically, and socially. My hope (and intention) is that it will be used and contributed to by others but initially it will be a place for me to share my own learnings as I try to start taking back control over my personal information and the information that is produced by me as I live my life. 
